@@ -20,6 +20,8 @@ def main():
     joblib.dump(model, "models/model.pkl")
 
     print(f"Model trained successfully. Accuracy: {accuracy:.4f}")
+    
+    print("Feature branch modification successful.")
 
 if __name__ == "__main__":
     main()
